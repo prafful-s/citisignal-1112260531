@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/feisal/ajo-citisignal/language-masters/en:/",
+    "/content/feisal/ajo-citisignal/language-masters/en/:/en/",
+    "/content/feisal/ajo-citisignal/configuration:/.helix/config.json",
+    "/content/feisal/ajo-citisignal/metadata:/metadata.json",
+    "/content/feisal/ajo-citisignal/redirects:/redirects.json",
+    "/content/feisal/ajo-citisignal/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/feisal/ajo-citisignal/",
+    "/content/dam/feisal/ajo-citisignal/"
   ]
 }
